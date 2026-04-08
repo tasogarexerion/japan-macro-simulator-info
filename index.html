@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Japan Macro Simulator</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0a0d12;
+        --panel: #10151d;
+        --border: #1d2632;
+        --text: #e7edf5;
+        --muted: #9aa7b5;
+        --accent: #14b8a6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+
+      main {
+        max-width: 920px;
+        margin: 48px auto;
+        padding: 0 20px;
+      }
+
+      section {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 24px;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.24);
+      }
+
+      h1,
+      h2 {
+        margin-top: 0;
+      }
+
+      p,
+      li {
+        line-height: 1.6;
+        color: var(--muted);
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      ul {
+        padding-left: 18px;
+      }
+
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 12px;
+        margin-top: 20px;
+      }
+
+      .meta div {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px;
+      }
+
+      .label {
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>Japan Macro Simulator</h1>
+        <p>
+          This is a public information page for a local research application that uses
+          official macroeconomic statistics, including CPI data from e-Stat, for
+          scenario-conditioned forecasting and probability simulation focused on Japan.
+        </p>
+
+        <div class="meta">
+          <div>
+            <div class="label">Purpose</div>
+            <p>Official-data retrieval, reproducible research workflows, and macro scenario simulation.</p>
+          </div>
+          <div>
+            <div class="label">Primary Sources</div>
+            <p>e-Stat, Bank of Japan, Ministry of Finance Japan, Cabinet Office ESRI, and U.S. EIA.</p>
+          </div>
+          <div>
+            <div class="label">Use Case</div>
+            <p>Local research and audit-friendly forecasting support, not a public consumer product.</p>
+          </div>
+        </div>
+
+        <h2>Repository Role</h2>
+        <p>
+          This public page exists as an informational landing page for API registration and
+          documentation. The main application may be developed and operated in a separate
+          private repository.
+        </p>
+
+        <h2>Modeling Notes</h2>
+        <ul>
+          <li>Probability outputs are treated as model-based approximations.</li>
+          <li>Stagflation probability is a model-internal regime probability.</li>
+          <li>No unsupported causal interpretation is implied by the output.</li>
+        </ul>
+
+        <p>
+          GitHub repository:
+          <a href="https://github.com/tasogarexerion/japan-macro-simulator-info">
+            github.com/tasogarexerion/japan-macro-simulator-info
+          </a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
